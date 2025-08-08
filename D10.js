@@ -235,7 +235,7 @@ const isThisAnEmail = (str) => {
 };
 
 console.log(isThisAnEmail("test@example.com"));
-
+console.log(isThisAnEmail("testexample.com"));
 /* ESERCIZIO 7
   Scrivi una funzione chiamata "whatDayIsIt" che ritorna il giorno della settimana 
   corrente.
